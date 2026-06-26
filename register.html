@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: linear-gradient(90deg, rgb(121, 40, 158), rgb(148, 148, 255));
+            padding: 3vh; 
+        }
+        #container_title{
+            width: 90vh;
+            height: 15vh;
+            color: aliceblue;
+            text-align: right;
+            
+
+        }
+        
+        #container_form_right{
+            width: 55vh;
+            height: max(60vh,300px);
+            float: left;
+            margin-left: 5vh;
+            background: #e4bdfd;
+            box-shadow: 2vh 2vh 2vh  rgba(0, 0, 0, 0.322);
+            border-radius: 1vh ;
+        }
+    .container_input{
+        margin-top: 3vh;
+        width: 80%;
+        margin-left: 10%;
+        position: relative;
+    }
+    .container_input label{
+        color: #000000c5;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .container_input input{
+        width: 66%;
+        height: 4vh;
+        border-radius: 1vh;
+        border: 0.1vh solid #555555c5;
+        padding-left: 1vh;
+    }
+    .container_input > button{
+        position: absolute;
+        width: 30%;
+        right: 6%;
+        top: 0.5vh;
+        background: white;
+        border: 0;
+        border-left: 1px solid #ff7b00c5;
+        color: #585858c5;
+    }
+    .container_input > button:hover{
+        color: #ff7b00c5;
+    }
+    #container_form_right h1{
+        text-align: center;
+        background-color: rgba(255, 255, 255, 0.884);
+        color: #555555c5;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        border-bottom: 15px dashed #7c0e9733;
+        padding: 3vh;
+    }
+    #container_btn_sub{
+        margin-top: 5vh;
+        margin-left: 10%;
+        padding-top: 1vh;
+        text-align: center;
+        width: 80%;
+        height:8vh;
+        border-top: 3px solid #600e97d8;
+
+    }
+    #btn_sub{
+        width: 70%;
+        height: 6vh;
+        background: #600e97;
+        border: 0;
+        border-radius: 1vh;
+        color: #fff;
+        font-size: 3vh;
+        font-weight: 600;
+        padding: 1vh 2vh;
+
+    }
+    #btn_sub:hover{
+        background-color: #600e9781;
+    }
+    #container_form_left{
+            background: #600e97;
+            box-shadow: 2vh 2vh 2vh  rgba(0, 0, 0, 0.322);
+            width: 30vh;
+            height: max(60vh,300px);
+            float: left;
+            border-radius: 1vh ;
+            overflow: hidden;
+        }
+    #container_form_left h2{
+        text-align: center;
+
+        color: white;
+        border-bottom: 15px dashed #7c0e9733;
+        padding: 3vh;   
+        background-color: #050000c5;
+    }
+    #container_list li{
+        color: white;
+        list-style: none;
+        text-align: center;
+
+        font-size: 2.5vh;
+        padding-top: 2vh;
+        padding-bottom: 2vh;
+    }
+
+    #container_list li:hover{
+        background-color: #19001fa6;
+    }
+    #container_list li a{
+        color: white;
+        text-transform: none;
+        text-decoration: none;
+        text-align: center;
+    }
+    </style>
+</head>
+<body>
+    <div id = 'container_title'>
+        <h1>最后一天福利，赶紧注册领取吧！</h1>
+        <p>限时免费领取注册礼包</p>
+        
+    </div>
+    <div id="container_form_left">
+        <h2>疯狂星期四</h2>
+        <div class='container_list'>
+            <ul id="container_list">
+                <li><a href="">端午一起抓祥瑞吧！</a></li>
+                <li><a href="">领取专属幸运</a></li>
+                <li><a href="">红包来啦!</a></li>
+                <li><a href="">送给心爱的她</a></li>
+            </ul>
+        </div>
+    </div>
+    
+    <div id="container_form_right">
+        <h1>Register</h1>
+        <form action="" method="post">
+            <div class="container_input">
+                <label for="username">Username:</label>
+                <input type="tel" id="username" name="username" placeholder="手机号">
+            </div>
+            <div class="container_input">
+                <label for="password">Password&nbsp;:</label>
+                <input type="password" id="password" name="password" placeholder="密码">
+            </div>
+            <div class="container_input">
+                <label for="phone">telphone&nbsp;&nbsp;:</label>
+                <input type="tel" id="phone" name="phone" placeholder="获取验证码">
+                <button type="button" id="btn_send_code">Send Code</button>
+            </div>
+            <div id="container_btn_sub">
+                <input type="submit" value="Register" id="btn_sub" >
+            </div>
+            
+        </form>
+    </div>
+</body>
+</html>
