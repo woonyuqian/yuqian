@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoo Keeper Application Form</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: 28px;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .section {
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            font-weight: bold;
+            font-size: 14px;
+            color: #555;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: inline-block;
+            font-size: 14px;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .required {
+            color: #c00;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="number"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px 10px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+            font-size: 14px;
+            font-family: inherit;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        select {
+            background: white;
+            cursor: pointer;
+        }
+
+        .checkbox-group {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+        }
+
+        .checkbox-item input[type="checkbox"] {
+            margin-right: 8px;
+        }
+
+        .checkbox-item label {
+            margin-bottom: 0;
+            font-size: 14px;
+        }
+
+        .submit-btn {
+            background: linear-gradient(to bottom, #87CEEB 0%, #5DADE2 100%);
+            color: #333;
+            border: 1px solid #4a90a4;
+            padding: 10px 25px;
+            font-size: 14px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .submit-btn:hover {
+            background: linear-gradient(to bottom, #5DADE2 0%, #3498db 100%);
+        }
+    </style>
+</head>
+<body>
+    <div class="container"> <!-- 最外层容器元素 -->
+        <h1>Zoo Keeper Application Form</h1>
+        <p class="subtitle">Please complete the form. Mandatory fields are marked with a <span class="required">*</span></p>
+
+        <form action="#" method="POST"> <!-- 表单元素 -->
+            <!-- Contact Details -->
+            <div class="section">  <!-- 联系方式外层容器块  -->
+                <div class="section-title">Contact Details</div> 
+                
+                <div class="form-group"> 
+                    <label for="name">Name <span class="required">*</span></label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telephone">Telephone</label>
+                    <input type="tel" id="telephone" name="telephone">
+                </div>      
+
+                <div class="form-group">
+                    <label for="email">Email <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+            </div>                 <!-- 联系方式元素块 结束 -->
+
+            <!-- Personal Information -->
+            <div class="section"> <!-- 个人信息外层容器块  -->
+                <div class="section-title">Personal Information</div>
+                
+                <div class="form-group">
+                    <label for="age"><span class="required">*</span>Age</label>
+                    <input type="number" id="age" name="age" min="18" max="100" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="gender">Gender</label>
+                    <select id="gender" name="gender">
+                        <option value="">Select...</option>
+                        <option value="female" selected>Female</option>
+                        <option value="male">Male</option>
+                        <option value="other">Other</option>
+                        <option value="prefer-not">Prefer not to say</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="zookeeper-story">When did you first know you wanted to be a zoo-keeper?</label>
+                    <textarea id="zookeeper-story" name="zookeeper-story" rows="4"></textarea>
+                </div>
+            </div>                <!--  个人信息元素块 结束 -->
+
+            <!-- Pick Your Favorite Animals -->
+            <div class="section"> <!-- 多选框块元素块外层容器 -->
+                <div class="section-title">Pick Your Favorite Animals</div>
+                
+                <div class="checkbox-group">   <!-- 多选框块元素 -->
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="zebra" name="animals" value="zebra">
+                        <label for="zebra">Zebra</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="cat" name="animals" value="cat">
+                        <label for="cat">Cat</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="anaconda" name="animals" value="anaconda">
+                        <label for="anaconda">Anaconda</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="human" name="animals" value="human">
+                        <label for="human">Human</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="elephant" name="animals" value="elephant">
+                        <label for="elephant">Elephant</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="wildebeest" name="animals" value="wildebeest">
+                        <label for="wildebeest">Wildebeest</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="pigeon" name="animals" value="pigeon">
+                        <label for="pigeon">Pigeon</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="crab" name="animals" value="crab">
+                        <label for="crab">Crab</label>
+                    </div>
+                </div>
+            </div>                <!-- 多选框块元素块 结束-->
+
+            <button type="submit" class="submit-btn">Submit Application</button>    <!-- 提交按钮 -->
+        </form>                          <!-- 表单元素块 结束-->
+    </div>                  <!--最外层容器元素块 结束-->
+</body>
+</html>
